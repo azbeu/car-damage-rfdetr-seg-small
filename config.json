@@ -1,0 +1,12 @@
+{
+  "model_name": "RFDETRSegSmall",
+  "rfdetr_version": "1.14.0",
+  "resolution": 576,
+  "class_names": [
+    "dent",
+    "broken_glass_or_lamp",
+    "scratch",
+    "missing_part",
+    "crack_or_tear"
+  ]
+}
